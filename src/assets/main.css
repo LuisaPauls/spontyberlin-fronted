@@ -21,8 +21,8 @@ a,
 }
 
   body {
-    background-color: #ffffff;
-    color: #1b4332;
+    background-color: #121212;
+    color: #FFFFFF;
   }
 
   header {
@@ -35,9 +35,9 @@ header img{
 }
 
 .meetup-card {
-  background-color: white;
-  color: #1b4332;
-  border: 3px solid #a3f000;
+  background-color: #244D3B;
+  color: #ffffff;
+  border: 3px solid #3F7656;
   padding: 20px;
   margin-bottom: 15px;
   border-radius: 12px;
