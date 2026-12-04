@@ -20,7 +20,7 @@ onMounted(async () => {
 
 const response = await fetch('https://spontyberlin-backend.onrender.com/meetup')
 const data = await response.json()
-meetups.value = [data]
+meetups.value = data
 
 })
 
